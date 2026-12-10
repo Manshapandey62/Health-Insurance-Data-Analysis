@@ -1,20 +1,20 @@
 # Health-Insurance-Data-Analysis
 Python-based analysis of 100,000 health insurance customer records
-# 🏥 Health Insurance Data Analysis
+#  Health Insurance Data Analysis
 
-## 📌 Project Overview
+##Project Overview
 This project focuses on analyzing health insurance customer data using Python to identify patterns in insurance premiums, medical expenses, claims, and customer health conditions.
 
 The analysis is performed on a dataset containing 100,000 records using Python libraries for data cleaning, exploratory data analysis (EDA), statistical analysis, and visualization.
 
-## 🎯 Project Objectives
+# Project Objectives
 - Analyze customer demographics and health conditions.
 - Understand health insurance premium patterns.
 - Explore medical expenses and insurance claims.
 - Identify relationships between BMI, age, and insurance costs.
 - Generate meaningful business insights through data visualization.
 
-## 🛠️ Technologies Used
+# Technologies Used
 - Python
 - Pandas
 - NumPy
@@ -22,7 +22,7 @@ The analysis is performed on a dataset containing 100,000 records using Python l
 - Seaborn
 - Google Colab
 
-## 📂 Project Workflow
+# Project Workflow
 
 1. Data Loading and Inspection
 2. Data Cleaning and Preprocessing
@@ -33,7 +33,7 @@ The analysis is performed on a dataset containing 100,000 records using Python l
 7. Data Visualization
 8. Business Insights and Conclusions
 
-## 📊 Key Analysis
+#  Key Analysis
 - Age-wise customer analysis
 - BMI distribution analysis
 - Premium and medical expense analysis
@@ -42,7 +42,7 @@ The analysis is performed on a dataset containing 100,000 records using Python l
 - Correlation analysis
 - Data visualization using Matplotlib and Seaborn
 
-## 📁 Repository Structure
+#  Repository Structure
 
 ```text
 Health-Insurance-Data-Analysis/
@@ -52,17 +52,17 @@ Health-Insurance-Data-Analysis/
 └── README.md
 ```
 
-## 💡 Key Learnings
+#  Key Learnings
 - Practical experience with Python for data analysis.
 - Data cleaning and preprocessing techniques.
 - Exploratory Data Analysis using Pandas and NumPy.
 - Data visualization using Matplotlib and Seaborn.
 - Extracting meaningful insights from large datasets.
 
-## 🏁 Conclusion
+#  Conclusion
 This project demonstrates how Python-based data analysis can help explore health insurance data, understand customer patterns, and identify factors associated with insurance premiums and claims.
 
-## 👩‍💻 Author
+##  Author
 Mansha Pandey
 
 **Domain:** Data Analytics
