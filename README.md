@@ -2,7 +2,7 @@
 Python-based analysis of 100,000 health insurance customer records
 #  Health Insurance Data Analysis
 
-##Project Overview
+## Project Overview
 This project focuses on analyzing health insurance customer data using Python to identify patterns in insurance premiums, medical expenses, claims, and customer health conditions.
 
 The analysis is performed on a dataset containing 100,000 records using Python libraries for data cleaning, exploratory data analysis (EDA), statistical analysis, and visualization.
